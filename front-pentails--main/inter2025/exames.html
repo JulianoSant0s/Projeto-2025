@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>PetShot - Exames</title>
+  <link rel="stylesheet" href="exames.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.5.25/jspdf.plugin.autotable.min.js"></script>
+</head>
+<body>
+  <div class="phone-container">
+    <div class="phone-frame">
+      <div class="status-bar"><div class="status-icons"></div></div>
+
+      <header class="header">
+        <h1>Exames</h1>
+        <div class="header-icons"><button class="dot"></button></div>
+      </header>
+
+      <main class="main-content">
+        <section class="pet-list">
+          <article class="pet-card clickable" data-key="rex">
+            <div class="pet-left"><div class="avatar">R</div></div>
+            <div class="pet-body">
+              <h3>Rex</h3>
+              <p class="muted">Canino / SRD</p>
+              <p class="muted small">Idade 3 anos • Usuário • Cadastrado 12/05/2025</p>
+            </div>
+            <div class="pet-right"><button class="btn-small">Histórico</button></div>
+          </article>
+
+          <article class="pet-card clickable" data-key="mia">
+            <div class="pet-left"><div class="avatar alt">M</div></div>
+            <div class="pet-body">
+              <h3>Mia</h3>
+              <p class="muted">Felino / SRD</p>
+              <p class="muted small">Idade 2 anos • Usuário • Cadastrado 08/03/2024</p>
+            </div>
+            <div class="pet-right"><button class="btn-small">Histórico</button></div>
+          </article>
+        </section>
+      </main>
+
+      <!-- Rodapé -->
+      <nav class="bottom-nav">
+        <button class="nav-btn" type="button" onclick="window.location.href='home.html'">
+          <svg viewBox="0 0 24 24" fill="currentColor" class="nav-icon"><path d="M10 20V14H14V20H19V12H22L12 3L2 12H5V20H10Z"/></svg>
+          <span>Início</span>
+        </button>
+
+        <button class="nav-btn" type="button" onclick="window.location.href='agenda.html'">
+          <svg viewBox="0 0 24 24" fill="currentColor" class="nav-icon"><path d="M19 3H18V1H16V3H8V1H6V3H5C3.89 3 3.01 3.9 3.01 5L3 19C3 20.1 3.89 21 5 21H19C20.1 21 21 20.1 21 19V5C21 3.9 20.1 3 19 3M19 19H5V8H19V19"/></svg>
+          <span>Agenda</span>
+        </button>
+
+        <button class="nav-btn" type="button" onclick="window.location.href='chat.html'">
+          <svg viewBox="0 0 24 24" fill="currentColor" class="nav-icon"><path d="M12 3C6.5 3 2 6.58 2 11C2 15.42 6.5 19 12 19C13.19 19 14.39 18.83 15.53 18.5C17.36 20 19.63 20.89 22 21C19.67 18.67 19.25 17.1 19.25 16.5C20.94 15.17 21.95 13.15 22 11C22 6.58 17.5 3 12 3Z"/></svg>
+          <span>Chat</span>
+        </button>
+
+        <button class="nav-btn active">
+          <svg viewBox="0 0 24 24" fill="currentColor" class="nav-icon"><path d="M12 2C13.1 2 14 2.9 14 4C14 5.1 13.1 6 12 6C10.9 6 10 5.1 10 4C10 2.9 10.9 2 12 2ZM21 9V7L15 1H5C3.89 1 3 1.89 3 3V21C3 22.11 3.89 23 5 23H19C20.11 23 21 22.11 21 21V9M19 9H14V4H19V9Z"/></svg>
+          <span>Exames</span>
+        </button>
+      </nav>
+    </div>
+  </div>
+
+  <!-- Modal -->
+  <div id="modal" class="modal" aria-hidden="true">
+    <div class="modal-content">
+      <button id="closeModal" class="close-x">✕</button>
+
+      <div class="modal-header">
+        <div class="modal-avatar" id="modalAvatar">R</div>
+        <div class="modal-title">
+          <h2 id="modalName">Nome</h2>
+          <p id="modalSub" class="muted">Espécie / Info</p>
+        </div>
+      </div>
+
+      <div class="modal-body">
+        <section class="section">
+          <h4>Histórico Clínico</h4>
+          <p id="histClinico">—</p>
+        </section>
+
+        <section class="section">
+          <h4>Exames Realizados</h4>
+          <table id="examsTable" class="clean-table">
+            <thead><tr><th>Data</th><th>Exame</th><th>Resultado</th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </section>
+
+        <section class="section">
+          <h4>Tratamentos / Medicações</h4>
+          <table id="medsTable" class="clean-table">
+            <thead><tr><th>Med.</th><th>Dose</th><th>Freq.</th><th>Duração</th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </section>
+
+        <section class="section">
+          <h4>Observações</h4>
+          <p id="observacoes">—</p>
+        </section>
+      </div>
+
+      <div class="modal-actions">
+        <button id="downloadPdf" class="btn-primary">Baixar Histórico (PDF)</button>
+        <button id="closeBtn" class="btn-secondary">Fechar</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="exames.js"></script>
+</body>
+</html>

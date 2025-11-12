@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PetShot - Perfil</title>
+  <link rel="stylesheet" href="perfil.css" />
+</head>
+<body>
+  <div class="phone-container">
+    <div class="phone-frame">
+
+      <!-- Status -->
+      <div class="status-bar">
+        <div class="status-icons"></div>
+      </div>
+
+      <!-- Header -->
+      <header class="header">
+        <h1>Perfil</h1>
+        <div class="header-icons">
+        
+        </div>
+      </header>
+
+      <!-- Main -->
+      <main class="main-content">
+        <!-- Informações do Usuário -->
+        <section class="user-section">
+          <div class="user-avatar">
+            <img id="userPhoto" src="fotos/usuario.png" alt="Usuário">
+            <button id="changePhoto">Alterar</button>
+          </div>
+          <div class="user-info">
+            <label>Nome</label>
+            <input type="text" id="userName" value="Wilton Juliano da Silva" disabled>
+            
+            <label>E-mail</label>
+            <input type="email" id="userEmail" value="wilton@email.com" disabled>
+
+            <label>Telefone</label>
+            <input type="tel" id="userPhone" value="(81) 98888-7766" disabled>
+
+            <label>Endereço</label>
+            <input type="text" id="userAddress" value="Rua das Flores, 123 - Recife" disabled>
+
+            <div class="address-type">
+              <label>Tipo:</label>
+              <button class="addr-btn active" id="houseBtn">Casa</button>
+              <button class="addr-btn" id="buildingBtn">Prédio</button>
+            </div>
+
+            <div id="buildingFields" class="hidden">
+              <label>Bloco:</label>
+              <input type="text" id="block" placeholder="Ex: B" disabled>
+              <label>Apartamento:</label>
+              <input type="text" id="apartment" placeholder="Ex: 302" disabled>
+            </div>
+
+            <button id="editBtn" class="edit-btn">Editar Informações</button>
+          </div>
+        </section>
+
+        <!-- Pets -->
+        <section class="pets-section">
+          <h2>Meus Pets</h2>
+          <div class="pet-card" data-name="Rex" data-age="3 anos" data-species="Cachorro" data-color="Dourado">
+            <img src="https://dummyimage.com/60x60/ffeaa7/2d3436?text=R" alt="Rex">
+            <div>
+              <h3>Rex</h3>
+              <p>3 anos</p>
+            </div>
+          </div>
+
+          <div class="pet-card" data-name="Mia" data-age="2 anos" data-species="Gato" data-color="Branco e cinza">
+            <img src="https://dummyimage.com/60x60/ffb3e1/2d3436?text=M" alt="Mia">
+            <div>
+              <h3>Mia</h3>
+              <p>2 anos</p>
+            </div>
+          </div>
+
+        </section>
+
+        <!-- Ações -->
+        <section class="actions-section">
+          <button class="action-btn" >🔒 Alterar Senha</button>
+          <button class="action-btn" onclick="window.location.href='login.html'">🚪 Sair da Conta</button>
+        </section>
+      </main>
+
+      <!--  Detalhes Pet -->
+      <div id="petModal" class="modal">
+        <div class="modal-content">
+          <button class="close-modal">✕</button>
+          <h2 id="petName"></h2>
+          <p><strong>Idade:</strong> <span id="petAge"></span></p>
+          <p><strong>Espécie:</strong> <span id="petSpecies"></span></p>
+          <p><strong>Cor:</strong> <span id="petColor"></span></p>
+        </div>
+      </div>
+
+      <!-- Rodapé -->
+      <nav class="bottom-nav">
+        <button class="nav-btn" onclick="window.location.href='home.html'">
+          <svg viewBox="0 0 24 24" fill="currentColor" class="nav-icon">
+            <path d="M10 20V14H14V20H19V12H22L12 3L2 12H5V20H10Z"/>
+          </svg>
+          <span>Início</span>
+        </button>
+        <button class="nav-btn" onclick="window.location.href='agenda.html'">
+          <svg viewBox="0 0 24 24" fill="currentColor" class="nav-icon">
+            <path d="M19 3H18V1H16V3H8V1H6V3H5C3.89 3 3.01 3.9 3.01 5L3 19C3 20.1 3.89 21 5 21H19C20.1 21 21 20.1 21 19V5C21 3.9 20.1 3 19 3M19 19H5V8H19V19"/>
+          </svg>
+          <span>Agenda</span>
+        </button>
+        <button class="nav-btn" onclick="window.location.href='chat.html'">
+          <svg viewBox="0 0 24 24" fill="currentColor" class="nav-icon">
+            <path d="M12 3C6.5 3 2 6.58 2 11C2 15.42 6.5 19 12 19C13.19 19 14.39 18.83 15.53 18.5C17.36 20 19.63 20.89 22 21C19.67 18.67 19.25 17.1 19.25 16.5C20.94 15.17 21.95 13.15 22 11C22 6.58 17.5 3 12 3Z"/>
+          </svg>
+          <span>Chat</span>
+        </button>
+        <button class="nav-btn active">
+          <svg viewBox="0 0 24 24" fill="currentColor" class="nav-icon">
+            <path d="M12 12C14.67 12 16.9 9.76 16.9 7.1C16.9 4.44 14.67 2.2 12 2.2C9.33 2.2 7.1 4.44 7.1 7.1C7.1 9.76 9.33 12 12 12ZM12 14.2C9.33 14.2 4 15.57 4 18.24V21.8H20V18.24C20 15.57 14.67 14.2 12 14.2Z"/>
+          </svg>
+          <span>Perfil</span>
+        </button>
+      </nav>
+    </div>
+  </div>
+
+  <script src="perfil.js"></script>
+</body>
+</html>

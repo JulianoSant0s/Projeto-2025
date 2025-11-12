@@ -1,0 +1,162 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.phone-container {
+  max-width: 375px;
+  width: 100%;
+}
+
+.phone-frame {
+  background: #f8f9fa;
+  border-radius: 30px;
+  overflow: hidden;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+  display: flex;
+  flex-direction: column;
+  height: 812px;
+}
+
+/* Barra de status */
+.status-bar {
+  background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%);
+  color: white;
+  padding: 8px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.status-icons span {
+  width: 18px;
+  height: 12px;
+  background: white;
+  display: inline-block;
+  border-radius: 2px;
+}
+
+/* Cabeçalho */
+.header {
+  background: linear-gradient(135deg, #ff9a9e, #fecfef);
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+}
+
+.header h1 {
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.header-icons button {
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+  margin-left: 10px;
+}
+
+.header-icons svg {
+  width: 22px;
+  height: 22px;
+}
+
+/* Conteúdo principal */
+.main-content {
+  flex: 1;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+
+/* Lista de pets */
+.notification-card {
+  background: white;
+  display: flex;
+  align-items: center;
+  border-radius: 16px;
+  padding: 12px;
+  margin-bottom: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: 0.3s ease;
+}
+
+.notification-card:hover {
+  transform: translateY(-2px);
+}
+
+.notification-card img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  margin-right: 12px;
+  object-fit: cover;
+}
+
+.notification-info h3 {
+  color: #2d3436;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.notification-info p {
+  color: #636e72;
+  font-size: 14px;
+}
+
+/* Navegação inferior */
+.bottom-nav {
+  background: white;
+  padding: 12px 20px 20px;
+  display: flex;
+  justify-content: space-around;
+  border-top: 1px solid #e9ecef;
+}
+
+.nav-btn {
+  background: none;
+  border: none;
+  color: #b2bec3;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.nav-btn.active {
+  color: #ff9a9e;
+  background: rgba(255, 154, 158, 0.1);
+  border-radius: 12px;
+  padding: 8px 12px;
+}
+
+.nav-btn:hover {
+  color: #636e72;
+}
+
+.nav-icon {
+  width: 24px;
+  height: 24px;
+}
+
+.nav-btn span {
+  font-size: 12px;
+  font-weight: 500;
+}

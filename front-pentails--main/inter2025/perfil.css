@@ -1,0 +1,204 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.phone-container { max-width: 375px; width: 100%; }
+.phone-frame {
+  background: #f8f9fa;
+  border-radius: 30px;
+  overflow: hidden;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+  height: 812px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Status + Header */
+.status-bar {
+  background: linear-gradient(135deg,#ff9a9e,#fecfef);
+  padding: 8px 20px;
+}
+.header {
+  background: linear-gradient(135deg,#ff9a9e,#fecfef);
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+}
+.header h1 { font-size: 22px; font-weight: 700; }
+
+/* Conteúdo */
+.main-content { flex: 1; padding: 20px; overflow-y: auto; }
+
+/* Usuário */
+.user-avatar {
+  text-align: center;
+  margin-bottom: 12px;
+}
+.user-avatar img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+}
+.user-avatar button {
+  margin-top: 6px;
+  background: #ff9a9e;
+  border: none;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 10px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.user-info label {
+  display: block;
+  margin-top: 10px;
+  font-size: 14px;
+  color: #555;
+}
+.user-info input {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  margin-top: 4px;
+  font-size: 14px;
+}
+.user-info input:disabled {
+  background: #f1f2f6;
+  color: #777;
+}
+
+.address-type {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+.addr-btn {
+  flex: 1;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 8px;
+  cursor: pointer;
+}
+.addr-btn.active {
+  background: #ff9a9e;
+  color: white;
+  border: none;
+}
+.hidden { display: none; }
+
+.edit-btn {
+  width: 100%;
+  margin-top: 16px;
+  background: linear-gradient(135deg,#a29bfe,#6c5ce7);
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Pets */
+.pets-section { margin-top: 24px; }
+.pets-section h2 { margin-bottom: 10px; color: #2d3436; }
+.pet-card {
+  background: white;
+  display: flex;
+  align-items: center;
+  border-radius: 14px;
+  padding: 10px;
+  margin-bottom: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  cursor: pointer;
+}
+.pet-card img {
+  width: 50px; height: 50px; border-radius: 50%; margin-right: 10px;
+}
+.add-pet-btn {
+  width: 100%;
+  background: #a29bfe;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+/* Ações */
+.actions-section { margin-top: 20px; }
+.action-btn {
+  width: 100%;
+  background: #f1f2f6;
+  border: none;
+  padding: 10px;
+  border-radius: 10px;
+  margin-bottom: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Modal */
+.modal {
+  display: none;
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.4);
+  justify-content: center;
+  align-items: center;
+  z-index: 10;
+}
+.modal-content {
+  background: white;
+  border-radius: 16px;
+  padding: 20px;
+  width: 85%;
+  position: relative;
+  text-align: center;
+}
+.close-modal {
+  position: absolute;
+  right: 10px;
+  top: 10px;
+  border: none;
+  background: none;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+/* Bottom nav */
+.bottom-nav {
+  background: white;
+  padding: 10px 20px 20px;
+  display: flex;
+  justify-content: space-around;
+  border-top: 1px solid #e9ecef;
+}
+.nav-btn {
+  background: none;
+  border: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  cursor: pointer;
+  color: #b2bec3;
+}
+.nav-btn.active {
+  color: #ff9a9e;
+  background: rgba(255,154,158,0.1);
+  border-radius: 12px;
+}
+.nav-icon { width: 22px; height: 22px; }
+.nav-btn span { font-size: 11px; }

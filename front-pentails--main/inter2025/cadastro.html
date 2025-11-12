@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PetShot - Cadastro</title>
+  <link rel="stylesheet" href="cadastro.css">
+</head>
+<body>
+  <div class="phone-container">
+    <div class="phone-frame">
+      
+      <!-- Barra de status (so para demostração)-->
+      <div class="status-bar">
+        <span class="time">22:21</span>
+        <div class="status-icons">
+          <span class="signal"></span>
+          <span class="wifi"></span>
+          <span class="battery"></span>
+        </div>
+      </div>
+
+      <!-- Cabeçalho -->
+      <header class="header">
+        <h1>Cadastro</h1>
+        <div class="header-icons">
+          <button>
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z"/>
+            </svg>
+          </button>
+        </div>
+      </header>
+
+      <!-- Conteúdo principal -->
+      <main class="main-content">
+        <form class="login-form" id="formCadastro">
+          <div class="input-group">
+            <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required>
+          </div>
+
+          <div class="input-group">
+            <input type="password" id="senha" name="senha" placeholder="Digite sua senha" required>
+          </div>
+
+          <div class="input-group">
+            <input type="text" id="email" name="email" placeholder="Digite seu e-mail" required>
+          </div>
+
+          <div class="input-group">
+            <label for="data-nascimento">Data de Nascimento</label>
+            <input type="date" id="data-nascimento" name="data-nascimento" required>
+          </div>
+
+          <div class="input-group">
+            <label for="genero">Gênero</label>
+            <select id="genero" name="genero" required>
+              <option value="">Selecione</option>
+              <option value="masculino">Masculino</option>
+              <option value="feminino">Feminino</option>
+              <option value="outro">Outro</option>
+              <option value="prefiro_nao_dizer">Prefiro não dizer</option>
+            </select>
+          </div>
+
+          <button type="submit" id="Entrar" class="btn-login">Entrar</button>
+        </form>
+      </main>
+
+      <!-- Navegação inferior -->
+      <nav class="bottom-nav">
+        <button class="nav-btn" type="button" onclick="window.location.href='login.html'">
+          <svg viewBox="0 0 24 24" fill="currentColor" class="nav-icon">
+            <path d="M10 20V14H14V20H19V12H22L12 3L2 12H5V20H10Z"/>
+          </svg>
+          <span>Login</span>
+        </button>
+      </nav>
+    </div>
+  </div>
+
+  <script>
+    // Impede o envio do formulário e redireciona para home.html
+    document.getElementById("formCadastro").addEventListener("submit", function(event) {
+      event.preventDefault(); // evita recarregar a página
+      window.location.href = "home.html"; // redireciona para a tela principal
+    });
+  </script>
+</body>
+</html>

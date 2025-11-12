@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PetShot - Login</title>
+  <link rel="stylesheet" href="login.css">
+</head>
+<body>
+  <div class="phone-container">
+    <div class="phone-frame">
+      
+      <!-- Barra de status -->
+      <div class="status-bar">
+        <span class="time">22:21</span>
+        <div class="status-icons">
+          <span class="signal"></span>
+          <span class="wifi"></span>
+          <span class="battery"></span>
+        </div>
+      </div>
+
+      <!-- Cabeçalho -->
+      <header class="header">
+        <h1>Login</h1>
+        <div class="header-icons">
+          <button>
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z"/>
+            </svg>
+          </button>
+        </div>
+      </header>
+
+      <!-- Conteúdo principal -->
+      <main class="main-content">
+        <form class="login-form" id="formLogin">
+          <div class="input-group">
+            <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required>
+          </div>
+
+          <div class="input-group">
+            <input type="password" id="senha" name="senha" placeholder="Digite sua senha" required>
+          </div>
+
+          <button type="button" class="btn-esqueceu">Esqueceu a senha?</button>
+
+          <button type="submit" class="btn-login">Entrar</button>
+        </form>
+      </main>
+
+      <!-- Navegação inferior -->
+      <nav class="bottom-nav">
+        <button class="nav-btn" type="button" onclick="window.location.href='cadastro.html'">
+          <svg viewBox="0 0 24 24" fill="currentColor" class="nav-icon">
+            <path d="M10 20V14H14V20H19V12H22L12 3L2 12H5V20H10Z"/>
+          </svg>
+          <span>Cadastro</span>
+        </button>
+      </nav>
+    </div>
+  </div>
+
+  <script>
+    // Impede o envio do formulário e redireciona para home.html
+    document.getElementById("formLogin").addEventListener("submit", function(event) {
+      event.preventDefault(); // Evita o reload da página
+      window.location.href = "home.html"; // Redireciona para a tela principal
+    });
+  </script>
+</body>
+</html>

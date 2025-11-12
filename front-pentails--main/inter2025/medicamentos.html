@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PetShot - Medicamentos</title>
+  <link rel="stylesheet" href="medicamentos.css" />
+</head>
+<body>
+  <div class="phone-container">
+    <div class="phone-frame">
+
+      <!-- Barra de status -->
+      <div class="status-bar"><div class="status-icons"></div></div>
+
+      <!-- Cabeçalho -->
+      <header class="header">
+        <h1>Medicamentos</h1>
+        <div class="header-icons"></div>
+      </header>
+
+      <!-- Conteúdo principal -->
+      <main class="main-content">
+
+        <!-- Mapa do dia -->
+        <section class="section">
+          <h2>💊 Medicamentos do Dia</h2>
+          <div class="med-list">
+            <div class="med-item">
+              <div>
+                <h3>Amoxicilina</h3>
+                <p>08:00 • 10mg/kg</p>
+              </div>
+              <button class="check-btn" onclick="toggleDose(this)">Tomado</button>
+            </div>
+            <div class="med-item">
+              <div>
+                <h3>Dipirona</h3>
+                <p>14:00 • 25mg/kg</p>
+              </div>
+              <button class="check-btn" onclick="toggleDose(this)">Tomado</button>
+            </div>
+          </div>
+        </section>
+
+        <!-- Receitas -->
+        <section class="section">
+          <h2>📋 Receitas Ativas</h2>
+          <div class="prescription-card">
+            <h3>Rex - Antibiótico</h3>
+            <p><strong>Medicamento:</strong> Amoxicilina 250mg</p>
+            <p><strong>Duração:</strong> 7 dias</p>
+            <p><strong>Veterinário:</strong> Dra. Fernanda Souza</p>
+          </div>
+          <div class="prescription-card">
+            <h3>Mia - Anti-inflamatório</h3>
+            <p><strong>Medicamento:</strong> Meloxicam 0,1mg/kg</p>
+            <p><strong>Duração:</strong> 5 dias</p>
+            <p><strong>Veterinário:</strong> Dr. João Lima</p>
+          </div>
+        </section>
+
+        <!-- Cálculo de dosagem -->
+        <section class="section">
+          <h2>⚗️ Cálculo de Dosagem</h2>
+          <div class="calc-box">
+            <label>Peso do animal (kg):</label>
+            <input type="number" id="peso" placeholder="Ex: 12" />
+
+            <label>Dose recomendada (mg/kg):</label>
+            <input type="number" id="dose" placeholder="Ex: 10" />
+
+            <button class="btn-calc" onclick="calcularDosagem()">Calcular</button>
+
+            <p id="resultado" class="resultado"></p>
+          </div>
+        </section>
+
+        <!-- Medicamentos mais usados -->
+        <section class="section">
+          <h2>📚 Principais Medicamentos</h2>
+          <table class="clean-table">
+            <thead>
+              <tr><th>Nome</th><th>Indicação</th><th>Dosagem</th><th>Observação</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Amoxicilina</td><td>Infecções bacterianas</td><td>10 mg/kg</td><td>2x ao dia</td></tr>
+              <tr><td>Dipirona</td><td>Dor e febre</td><td>25 mg/kg</td><td>A cada 8h</td></tr>
+              <tr><td>Meloxicam</td><td>Inflamações</td><td>0.1 mg/kg</td><td>1x ao dia</td></tr>
+              <tr><td>Prednisona</td><td>Reações alérgicas</td><td>0.5 mg/kg</td><td>1x ao dia</td></tr>
+            </tbody>
+          </table>
+        </section>
+      </main>
+
+      <!-- Rodapé -->
+      <nav class="bottom-nav">
+        <button class="nav-btn" onclick="window.location.href='home.html'">
+          <svg viewBox="0 0 24 24" fill="currentColor" class="nav-icon">
+            <path d="M10 20V14H14V20H19V12H22L12 3L2 12H5V20H10Z"/>
+          </svg><span>Início</span>
+        </button>
+        <button class="nav-btn" onclick="window.location.href='agenda.html'">
+          <svg viewBox="0 0 24 24" fill="currentColor" class="nav-icon">
+            <path d="M19 3H18V1H16V3H8V1H6V3H5V5H19V3Z"/>
+          </svg><span>Agenda</span>
+        </button>
+        <button class="nav-btn" onclick="window.location.href='chat.html'">
+          <svg viewBox="0 0 24 24" fill="currentColor" class="nav-icon">
+            <path d="M12 3C6.5 3 2 6.58 2 11C2 15.42 6.5 19 12 19C13.19 19 14.39 18.83 15.53 18.5C17.36 20 19.63 20.89 22 21C19.67 18.67 19.25 17.1 19.25 16.5C20.94 15.17 21.95 13.15 22 11C22 6.58 17.5 3 12 3Z"/>
+          </svg><span>Chat</span>
+        </button>
+        <button class="nav-btn active">
+          <svg viewBox="0 0 24 24" fill="currentColor" class="nav-icon">
+            <path d="M6 3H18V5H6V3M17 6H7L6.5 18H17.5L17 6Z"/>
+          </svg><span>Medicamentos</span>
+        </button>
+      </nav>
+    </div>
+  </div>
+
+  <script src="medicamentos.js"></script>
+</body>
+</html>
